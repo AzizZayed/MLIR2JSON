@@ -1,0 +1,1000 @@
+{
+  "attributes": [],
+  "dialect": "builtin",
+  "id": 0,
+  "name": "builtin.module",
+  "operands": [],
+  "properties": [],
+  "regions": [
+    {
+      "blocks": [
+        {
+          "arguments": [],
+          "id": 0,
+          "operations": [
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 1,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(tensor<1000000x4xf64>) -> tensor<1000000xf64>",
+                    "type": {
+                      "inputs": [
+                        {
+                          "element": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            1000000,
+                            4
+                          ],
+                          "text": "tensor<1000000x4xf64>"
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "element": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            1000000
+                          ],
+                          "text": "tensor<1000000xf64>"
+                        }
+                      ],
+                      "text": "(tensor<1000000x4xf64>) -> tensor<1000000xf64>"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"eval_polys\"",
+                    "value": "eval_polys"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": [
+                    {
+                      "arguments": [
+                        {
+                          "id": 0,
+                          "type": {
+                            "element": {
+                              "kind": "float",
+                              "text": "f64",
+                              "width": 64
+                            },
+                            "kind": "ranked_tensor",
+                            "shape": [
+                              1000000,
+                              4
+                            ],
+                            "text": "tensor<1000000x4xf64>"
+                          }
+                        }
+                      ],
+                      "id": 0,
+                      "operations": [
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 1,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "hex": "0x4014000000000000",
+                                "kind": "float",
+                                "text": "5.000000e+00 : f64",
+                                "value": 5
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 1,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 2,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "0 : index",
+                                "value": 0
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 2,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 3,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "1 : index",
+                                "value": 1
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 3,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 4,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "2 : index",
+                                "value": 2
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 4,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 5,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "3 : index",
+                                "value": 3
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 5,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 6,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "1000000 : index",
+                                "value": 1000000
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 6,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "tensor",
+                          "id": 7,
+                          "name": "tensor.empty",
+                          "operands": [],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 7,
+                              "type": {
+                                "element": {
+                                  "kind": "float",
+                                  "text": "f64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  1000000
+                                ],
+                                "text": "tensor<1000000xf64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "scf",
+                          "id": 8,
+                          "name": "scf.for",
+                          "operands": [
+                            2,
+                            6,
+                            3,
+                            7
+                          ],
+                          "properties": [],
+                          "regions": [
+                            {
+                              "blocks": [
+                                {
+                                  "arguments": [
+                                    {
+                                      "id": 9,
+                                      "type": {
+                                        "kind": "index",
+                                        "text": "index"
+                                      }
+                                    },
+                                    {
+                                      "id": 10,
+                                      "type": {
+                                        "element": {
+                                          "kind": "float",
+                                          "text": "f64",
+                                          "width": 64
+                                        },
+                                        "kind": "ranked_tensor",
+                                        "shape": [
+                                          1000000
+                                        ],
+                                        "text": "tensor<1000000xf64>"
+                                      }
+                                    }
+                                  ],
+                                  "id": 0,
+                                  "operations": [
+                                    {
+                                      "attributes": [],
+                                      "dialect": "tensor",
+                                      "id": 1,
+                                      "name": "tensor.extract",
+                                      "operands": [
+                                        0,
+                                        9,
+                                        2
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 11,
+                                          "type": {
+                                            "kind": "float",
+                                            "text": "f64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "tensor",
+                                      "id": 2,
+                                      "name": "tensor.extract",
+                                      "operands": [
+                                        0,
+                                        9,
+                                        3
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 12,
+                                          "type": {
+                                            "kind": "float",
+                                            "text": "f64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "tensor",
+                                      "id": 3,
+                                      "name": "tensor.extract",
+                                      "operands": [
+                                        0,
+                                        9,
+                                        4
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 13,
+                                          "type": {
+                                            "kind": "float",
+                                            "text": "f64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "tensor",
+                                      "id": 4,
+                                      "name": "tensor.extract",
+                                      "operands": [
+                                        0,
+                                        9,
+                                        5
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 14,
+                                          "type": {
+                                            "kind": "float",
+                                            "text": "f64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "func",
+                                      "id": 5,
+                                      "name": "func.call",
+                                      "operands": [
+                                        11,
+                                        12,
+                                        13,
+                                        14,
+                                        1
+                                      ],
+                                      "properties": [
+                                        {
+                                          "name": "callee",
+                                          "value": {
+                                            "kind": "symbol_ref",
+                                            "nested": [],
+                                            "root": "poly_eval_3",
+                                            "text": "@poly_eval_3"
+                                          }
+                                        }
+                                      ],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 15,
+                                          "type": {
+                                            "kind": "float",
+                                            "text": "f64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "tensor",
+                                      "id": 6,
+                                      "name": "tensor.insert",
+                                      "operands": [
+                                        15,
+                                        10,
+                                        9
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 16,
+                                          "type": {
+                                            "element": {
+                                              "kind": "float",
+                                              "text": "f64",
+                                              "width": 64
+                                            },
+                                            "kind": "ranked_tensor",
+                                            "shape": [
+                                              1000000
+                                            ],
+                                            "text": "tensor<1000000xf64>"
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "scf",
+                                      "id": 7,
+                                      "name": "scf.yield",
+                                      "operands": [
+                                        16
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [],
+                                      "successors": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "results": [
+                            {
+                              "id": 8,
+                              "type": {
+                                "element": {
+                                  "kind": "float",
+                                  "text": "f64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  1000000
+                                ],
+                                "text": "tensor<1000000xf64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 9,
+                          "name": "func.return",
+                          "operands": [
+                            8
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 2,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(f64, f64, f64, f64, f64) -> f64",
+                    "type": {
+                      "inputs": [
+                        {
+                          "kind": "float",
+                          "text": "f64",
+                          "width": 64
+                        },
+                        {
+                          "kind": "float",
+                          "text": "f64",
+                          "width": 64
+                        },
+                        {
+                          "kind": "float",
+                          "text": "f64",
+                          "width": 64
+                        },
+                        {
+                          "kind": "float",
+                          "text": "f64",
+                          "width": 64
+                        },
+                        {
+                          "kind": "float",
+                          "text": "f64",
+                          "width": 64
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "kind": "float",
+                          "text": "f64",
+                          "width": 64
+                        }
+                      ],
+                      "text": "(f64, f64, f64, f64, f64) -> f64"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"poly_eval_3\"",
+                    "value": "poly_eval_3"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": [
+                    {
+                      "arguments": [
+                        {
+                          "id": 17,
+                          "type": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          }
+                        },
+                        {
+                          "id": 18,
+                          "type": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          }
+                        },
+                        {
+                          "id": 19,
+                          "type": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          }
+                        },
+                        {
+                          "id": 20,
+                          "type": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          }
+                        },
+                        {
+                          "id": 21,
+                          "type": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          }
+                        }
+                      ],
+                      "id": 0,
+                      "operations": [
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 1,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "hex": "0x4000000000000000",
+                                "kind": "float",
+                                "text": "2.000000e+00 : f64",
+                                "value": 2
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 22,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 2,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "hex": "0x4008000000000000",
+                                "kind": "float",
+                                "text": "3.000000e+00 : f64",
+                                "value": 3
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 23,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "math",
+                          "id": 3,
+                          "name": "math.powf",
+                          "operands": [
+                            21,
+                            22
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 24,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "math",
+                          "id": 4,
+                          "name": "math.powf",
+                          "operands": [
+                            21,
+                            23
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 25,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 5,
+                          "name": "arith.mulf",
+                          "operands": [
+                            19,
+                            21
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 26,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 6,
+                          "name": "arith.mulf",
+                          "operands": [
+                            18,
+                            24
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 27,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 7,
+                          "name": "arith.mulf",
+                          "operands": [
+                            17,
+                            25
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 28,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 8,
+                          "name": "arith.addf",
+                          "operands": [
+                            27,
+                            28
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 29,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 9,
+                          "name": "arith.addf",
+                          "operands": [
+                            26,
+                            29
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 30,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 10,
+                          "name": "arith.addf",
+                          "operands": [
+                            20,
+                            30
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 31,
+                              "type": {
+                                "kind": "float",
+                                "text": "f64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 11,
+                          "name": "func.return",
+                          "operands": [
+                            31
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "results": [],
+              "successors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": [],
+  "successors": []
+}

@@ -1,0 +1,30 @@
+# Scope clang-tidy (and clangd's clang-tidy integration) to this project's own
+# source. Without this, editors lint every transitively-included LLVM/MLIR
+# header and report thousands of irrelevant warnings.
+#
+# The disabled checks are noisy or false-positive-prone for this codebase:
+#   - misc-no-recursion: the serializers are intentionally mutually recursive.
+#   - performance-unnecessary-value-param / -enum-size: MLIR Value/Type/Attribute
+#     are cheap pass-by-value handles; passing them by value is idiomatic.
+#   - readability-identifier-length / magic-numbers / braces-around-statements:
+#     stylistic noise we don't enforce.
+#   - modernize-use-trailing-return-type: not this codebase's style.
+Checks: >
+  bugprone-*,
+  performance-*,
+  readability-*,
+  modernize-*,
+  -misc-no-recursion,
+  -performance-unnecessary-value-param,
+  -performance-enum-size,
+  -modernize-use-trailing-return-type,
+  -readability-identifier-length,
+  -readability-magic-numbers,
+  -readability-braces-around-statements,
+  -readability-function-cognitive-complexity,
+  -readability-implicit-bool-conversion,
+  -bugprone-easily-swappable-parameters,
+  -modernize-return-braced-init-list,
+  -modernize-use-nodiscard
+HeaderFilterRegex: 'mlir2json\.cpp$'
+WarningsAsErrors: ''

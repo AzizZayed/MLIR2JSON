@@ -1,0 +1,17 @@
+[package]
+name = "mlir"
+version = "0.1.0"
+edition = "2021"
+description = "Generic, dialect-agnostic Rust mirror of MLIR IR for JSON round-tripping."
+
+[lib]
+name = "mlir"
+path = "mlir.rs"
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+regex = "1"

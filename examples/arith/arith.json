@@ -1,0 +1,1000 @@
+{
+  "attributes": [],
+  "dialect": "builtin",
+  "id": 0,
+  "name": "builtin.module",
+  "operands": [],
+  "properties": [],
+  "regions": [
+    {
+      "blocks": [
+        {
+          "arguments": [],
+          "id": 0,
+          "operations": [
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 1,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(i64) -> ()",
+                    "type": {
+                      "inputs": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [],
+                      "text": "(i64) -> ()"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"printI64\"",
+                    "value": "printI64"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 2,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(f64) -> ()",
+                    "type": {
+                      "inputs": [
+                        {
+                          "kind": "float",
+                          "text": "f64",
+                          "width": 64
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [],
+                      "text": "(f64) -> ()"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"printF64\"",
+                    "value": "printF64"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 3,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "() -> ()",
+                    "type": {
+                      "inputs": [],
+                      "kind": "function",
+                      "results": [],
+                      "text": "() -> ()"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"printComma\"",
+                    "value": "printComma"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 4,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "() -> ()",
+                    "type": {
+                      "inputs": [],
+                      "kind": "function",
+                      "results": [],
+                      "text": "() -> ()"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"printNewline\"",
+                    "value": "printNewline"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 5,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "() -> i64",
+                    "type": {
+                      "inputs": [],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        }
+                      ],
+                      "text": "() -> i64"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"clock\"",
+                    "value": "clock"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 6,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(i32) -> i32",
+                    "type": {
+                      "inputs": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i32",
+                          "width": 32
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i32",
+                          "width": 32
+                        }
+                      ],
+                      "text": "(i32) -> i32"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"putchar\"",
+                    "value": "putchar"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "llvm",
+              "id": 7,
+              "name": "llvm.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "CConv",
+                  "value": {
+                    "kind": "other",
+                    "text": "#llvm.cconv<ccc>"
+                  }
+                },
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "!llvm.func<i32 (ptr, ...)>",
+                    "type": {
+                      "kind": "other",
+                      "text": "!llvm.func<i32 (ptr, ...)>"
+                    }
+                  }
+                },
+                {
+                  "name": "linkage",
+                  "value": {
+                    "kind": "other",
+                    "text": "#llvm.linkage<external>"
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"printf\"",
+                    "value": "printf"
+                  }
+                },
+                {
+                  "name": "unnamed_addr",
+                  "value": {
+                    "kind": "integer",
+                    "text": "0 : i64",
+                    "value": 0
+                  }
+                },
+                {
+                  "name": "visibility_",
+                  "value": {
+                    "kind": "integer",
+                    "text": "0 : i64",
+                    "value": 0
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 8,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(tensor<?xf64>) -> ()",
+                    "type": {
+                      "inputs": [
+                        {
+                          "element": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            -9223372036854775808
+                          ],
+                          "text": "tensor<?xf64>"
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [],
+                      "text": "(tensor<?xf64>) -> ()"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"printF64Tensor1D\"",
+                    "value": "printF64Tensor1D"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 9,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(tensor<?x?xf64>) -> ()",
+                    "type": {
+                      "inputs": [
+                        {
+                          "element": {
+                            "kind": "float",
+                            "text": "f64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            -9223372036854775808,
+                            -9223372036854775808
+                          ],
+                          "text": "tensor<?x?xf64>"
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [],
+                      "text": "(tensor<?x?xf64>) -> ()"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"printF64Tensor2D\"",
+                    "value": "printF64Tensor2D"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 10,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(i64, i64) -> ()",
+                    "type": {
+                      "inputs": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        },
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [],
+                      "text": "(i64, i64) -> ()"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"displayTime\"",
+                    "value": "displayTime"
+                  }
+                },
+                {
+                  "name": "sym_visibility",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"private\"",
+                    "value": "private"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": []
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 11,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "() -> i64",
+                    "type": {
+                      "inputs": [],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        }
+                      ],
+                      "text": "() -> i64"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"main\"",
+                    "value": "main"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": [
+                    {
+                      "arguments": [],
+                      "id": 0,
+                      "operations": [
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 1,
+                          "name": "func.call",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "callee",
+                              "value": {
+                                "kind": "symbol_ref",
+                                "nested": [],
+                                "root": "clock",
+                                "text": "@clock"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 0,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 2,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "data": {
+                                  "f64": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6
+                                  ]
+                                },
+                                "kind": "dense",
+                                "splat": false,
+                                "text": "dense<[[1.000000e+00, 2.000000e+00, 3.000000e+00], [4.000000e+00, 5.000000e+00, 6.000000e+00]]> : tensor<2x3xf64>",
+                                "type": {
+                                  "element": {
+                                    "kind": "float",
+                                    "text": "f64",
+                                    "width": 64
+                                  },
+                                  "kind": "ranked_tensor",
+                                  "shape": [
+                                    2,
+                                    3
+                                  ],
+                                  "text": "tensor<2x3xf64>"
+                                }
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 1,
+                              "type": {
+                                "element": {
+                                  "kind": "float",
+                                  "text": "f64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  2,
+                                  3
+                                ],
+                                "text": "tensor<2x3xf64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 3,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "data": {
+                                  "f64": [
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7
+                                  ]
+                                },
+                                "kind": "dense",
+                                "splat": false,
+                                "text": "dense<[[2.000000e+00, 3.000000e+00, 4.000000e+00], [5.000000e+00, 6.000000e+00, 7.000000e+00]]> : tensor<2x3xf64>",
+                                "type": {
+                                  "element": {
+                                    "kind": "float",
+                                    "text": "f64",
+                                    "width": 64
+                                  },
+                                  "kind": "ranked_tensor",
+                                  "shape": [
+                                    2,
+                                    3
+                                  ],
+                                  "text": "tensor<2x3xf64>"
+                                }
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 2,
+                              "type": {
+                                "element": {
+                                  "kind": "float",
+                                  "text": "f64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  2,
+                                  3
+                                ],
+                                "text": "tensor<2x3xf64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 4,
+                          "name": "arith.addf",
+                          "operands": [
+                            1,
+                            2
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 3,
+                              "type": {
+                                "element": {
+                                  "kind": "float",
+                                  "text": "f64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  2,
+                                  3
+                                ],
+                                "text": "tensor<2x3xf64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "tensor",
+                          "id": 5,
+                          "name": "tensor.cast",
+                          "operands": [
+                            3
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 4,
+                              "type": {
+                                "element": {
+                                  "kind": "float",
+                                  "text": "f64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  -9223372036854775808,
+                                  -9223372036854775808
+                                ],
+                                "text": "tensor<?x?xf64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 6,
+                          "name": "func.call",
+                          "operands": [
+                            4
+                          ],
+                          "properties": [
+                            {
+                              "name": "callee",
+                              "value": {
+                                "kind": "symbol_ref",
+                                "nested": [],
+                                "root": "printF64Tensor2D",
+                                "text": "@printF64Tensor2D"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 7,
+                          "name": "func.call",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "callee",
+                              "value": {
+                                "kind": "symbol_ref",
+                                "nested": [],
+                                "root": "printNewline",
+                                "text": "@printNewline"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 8,
+                          "name": "func.call",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "callee",
+                              "value": {
+                                "kind": "symbol_ref",
+                                "nested": [],
+                                "root": "clock",
+                                "text": "@clock"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 5,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 9,
+                          "name": "func.call",
+                          "operands": [
+                            0,
+                            5
+                          ],
+                          "properties": [
+                            {
+                              "name": "callee",
+                              "value": {
+                                "kind": "symbol_ref",
+                                "nested": [],
+                                "root": "displayTime",
+                                "text": "@displayTime"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 10,
+                          "name": "func.call",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "callee",
+                              "value": {
+                                "kind": "symbol_ref",
+                                "nested": [],
+                                "root": "printNewline",
+                                "text": "@printNewline"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 11,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "0 : i64",
+                                "value": 0
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 6,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 12,
+                          "name": "func.return",
+                          "operands": [
+                            6
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "results": [],
+              "successors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": [],
+  "successors": []
+}

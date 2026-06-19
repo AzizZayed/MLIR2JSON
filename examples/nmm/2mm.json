@@ -1,0 +1,615 @@
+{
+  "attributes": [],
+  "dialect": "builtin",
+  "id": 0,
+  "name": "builtin.module",
+  "operands": [],
+  "properties": [],
+  "regions": [
+    {
+      "blocks": [
+        {
+          "arguments": [],
+          "id": 0,
+          "operations": [
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 1,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(tensor<100x10xi64>, tensor<10x150xi64>, tensor<150x8xi64>) -> tensor<100x8xi64>",
+                    "type": {
+                      "inputs": [
+                        {
+                          "element": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            100,
+                            10
+                          ],
+                          "text": "tensor<100x10xi64>"
+                        },
+                        {
+                          "element": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            10,
+                            150
+                          ],
+                          "text": "tensor<10x150xi64>"
+                        },
+                        {
+                          "element": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            150,
+                            8
+                          ],
+                          "text": "tensor<150x8xi64>"
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "element": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            100,
+                            8
+                          ],
+                          "text": "tensor<100x8xi64>"
+                        }
+                      ],
+                      "text": "(tensor<100x10xi64>, tensor<10x150xi64>, tensor<150x8xi64>) -> tensor<100x8xi64>"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"_2mm\"",
+                    "value": "_2mm"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": [
+                    {
+                      "arguments": [
+                        {
+                          "id": 0,
+                          "type": {
+                            "element": {
+                              "kind": "integer",
+                              "signed": false,
+                              "text": "i64",
+                              "width": 64
+                            },
+                            "kind": "ranked_tensor",
+                            "shape": [
+                              100,
+                              10
+                            ],
+                            "text": "tensor<100x10xi64>"
+                          }
+                        },
+                        {
+                          "id": 1,
+                          "type": {
+                            "element": {
+                              "kind": "integer",
+                              "signed": false,
+                              "text": "i64",
+                              "width": 64
+                            },
+                            "kind": "ranked_tensor",
+                            "shape": [
+                              10,
+                              150
+                            ],
+                            "text": "tensor<10x150xi64>"
+                          }
+                        },
+                        {
+                          "id": 2,
+                          "type": {
+                            "element": {
+                              "kind": "integer",
+                              "signed": false,
+                              "text": "i64",
+                              "width": 64
+                            },
+                            "kind": "ranked_tensor",
+                            "shape": [
+                              150,
+                              8
+                            ],
+                            "text": "tensor<150x8xi64>"
+                          }
+                        }
+                      ],
+                      "id": 0,
+                      "operations": [
+                        {
+                          "attributes": [],
+                          "dialect": "tensor",
+                          "id": 1,
+                          "name": "tensor.empty",
+                          "operands": [],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 3,
+                              "type": {
+                                "element": {
+                                  "kind": "integer",
+                                  "signed": false,
+                                  "text": "i64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  100,
+                                  150
+                                ],
+                                "text": "tensor<100x150xi64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "linalg",
+                          "id": 2,
+                          "name": "linalg.matmul",
+                          "operands": [
+                            0,
+                            1,
+                            3
+                          ],
+                          "properties": [
+                            {
+                              "name": "indexing_maps",
+                              "value": {
+                                "elements": [
+                                  {
+                                    "kind": "affine_map",
+                                    "text": "affine_map<(d0, d1, d2) -> (d0, d2)>"
+                                  },
+                                  {
+                                    "kind": "affine_map",
+                                    "text": "affine_map<(d0, d1, d2) -> (d2, d1)>"
+                                  },
+                                  {
+                                    "kind": "affine_map",
+                                    "text": "affine_map<(d0, d1, d2) -> (d0, d1)>"
+                                  }
+                                ],
+                                "kind": "array",
+                                "text": "[affine_map<(d0, d1, d2) -> (d0, d2)>, affine_map<(d0, d1, d2) -> (d2, d1)>, affine_map<(d0, d1, d2) -> (d0, d1)>]"
+                              }
+                            },
+                            {
+                              "name": "operandSegmentSizes",
+                              "value": {
+                                "data": {
+                                  "i32": [
+                                    2,
+                                    1
+                                  ]
+                                },
+                                "kind": "dense_array",
+                                "text": "array<i32: 2, 1>"
+                              }
+                            }
+                          ],
+                          "regions": [
+                            {
+                              "blocks": [
+                                {
+                                  "arguments": [
+                                    {
+                                      "id": 5,
+                                      "type": {
+                                        "kind": "integer",
+                                        "signed": false,
+                                        "text": "i64",
+                                        "width": 64
+                                      }
+                                    },
+                                    {
+                                      "id": 6,
+                                      "type": {
+                                        "kind": "integer",
+                                        "signed": false,
+                                        "text": "i64",
+                                        "width": 64
+                                      }
+                                    },
+                                    {
+                                      "id": 7,
+                                      "type": {
+                                        "kind": "integer",
+                                        "signed": false,
+                                        "text": "i64",
+                                        "width": 64
+                                      }
+                                    }
+                                  ],
+                                  "id": 0,
+                                  "operations": [
+                                    {
+                                      "attributes": [],
+                                      "dialect": "arith",
+                                      "id": 1,
+                                      "name": "arith.muli",
+                                      "operands": [
+                                        5,
+                                        6
+                                      ],
+                                      "properties": [
+                                        {
+                                          "name": "overflowFlags",
+                                          "value": {
+                                            "kind": "other",
+                                            "text": "#arith.overflow<none>"
+                                          }
+                                        }
+                                      ],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 8,
+                                          "type": {
+                                            "kind": "integer",
+                                            "signed": false,
+                                            "text": "i64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "arith",
+                                      "id": 2,
+                                      "name": "arith.addi",
+                                      "operands": [
+                                        7,
+                                        8
+                                      ],
+                                      "properties": [
+                                        {
+                                          "name": "overflowFlags",
+                                          "value": {
+                                            "kind": "other",
+                                            "text": "#arith.overflow<none>"
+                                          }
+                                        }
+                                      ],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 9,
+                                          "type": {
+                                            "kind": "integer",
+                                            "signed": false,
+                                            "text": "i64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "linalg",
+                                      "id": 3,
+                                      "name": "linalg.yield",
+                                      "operands": [
+                                        9
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [],
+                                      "successors": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "results": [
+                            {
+                              "id": 4,
+                              "type": {
+                                "element": {
+                                  "kind": "integer",
+                                  "signed": false,
+                                  "text": "i64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  100,
+                                  150
+                                ],
+                                "text": "tensor<100x150xi64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "tensor",
+                          "id": 3,
+                          "name": "tensor.empty",
+                          "operands": [],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 10,
+                              "type": {
+                                "element": {
+                                  "kind": "integer",
+                                  "signed": false,
+                                  "text": "i64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  100,
+                                  8
+                                ],
+                                "text": "tensor<100x8xi64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "linalg",
+                          "id": 4,
+                          "name": "linalg.matmul",
+                          "operands": [
+                            4,
+                            2,
+                            10
+                          ],
+                          "properties": [
+                            {
+                              "name": "indexing_maps",
+                              "value": {
+                                "elements": [
+                                  {
+                                    "kind": "affine_map",
+                                    "text": "affine_map<(d0, d1, d2) -> (d0, d2)>"
+                                  },
+                                  {
+                                    "kind": "affine_map",
+                                    "text": "affine_map<(d0, d1, d2) -> (d2, d1)>"
+                                  },
+                                  {
+                                    "kind": "affine_map",
+                                    "text": "affine_map<(d0, d1, d2) -> (d0, d1)>"
+                                  }
+                                ],
+                                "kind": "array",
+                                "text": "[affine_map<(d0, d1, d2) -> (d0, d2)>, affine_map<(d0, d1, d2) -> (d2, d1)>, affine_map<(d0, d1, d2) -> (d0, d1)>]"
+                              }
+                            },
+                            {
+                              "name": "operandSegmentSizes",
+                              "value": {
+                                "data": {
+                                  "i32": [
+                                    2,
+                                    1
+                                  ]
+                                },
+                                "kind": "dense_array",
+                                "text": "array<i32: 2, 1>"
+                              }
+                            }
+                          ],
+                          "regions": [
+                            {
+                              "blocks": [
+                                {
+                                  "arguments": [
+                                    {
+                                      "id": 12,
+                                      "type": {
+                                        "kind": "integer",
+                                        "signed": false,
+                                        "text": "i64",
+                                        "width": 64
+                                      }
+                                    },
+                                    {
+                                      "id": 13,
+                                      "type": {
+                                        "kind": "integer",
+                                        "signed": false,
+                                        "text": "i64",
+                                        "width": 64
+                                      }
+                                    },
+                                    {
+                                      "id": 14,
+                                      "type": {
+                                        "kind": "integer",
+                                        "signed": false,
+                                        "text": "i64",
+                                        "width": 64
+                                      }
+                                    }
+                                  ],
+                                  "id": 0,
+                                  "operations": [
+                                    {
+                                      "attributes": [],
+                                      "dialect": "arith",
+                                      "id": 1,
+                                      "name": "arith.muli",
+                                      "operands": [
+                                        12,
+                                        13
+                                      ],
+                                      "properties": [
+                                        {
+                                          "name": "overflowFlags",
+                                          "value": {
+                                            "kind": "other",
+                                            "text": "#arith.overflow<none>"
+                                          }
+                                        }
+                                      ],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 15,
+                                          "type": {
+                                            "kind": "integer",
+                                            "signed": false,
+                                            "text": "i64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "arith",
+                                      "id": 2,
+                                      "name": "arith.addi",
+                                      "operands": [
+                                        14,
+                                        15
+                                      ],
+                                      "properties": [
+                                        {
+                                          "name": "overflowFlags",
+                                          "value": {
+                                            "kind": "other",
+                                            "text": "#arith.overflow<none>"
+                                          }
+                                        }
+                                      ],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 16,
+                                          "type": {
+                                            "kind": "integer",
+                                            "signed": false,
+                                            "text": "i64",
+                                            "width": 64
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "linalg",
+                                      "id": 3,
+                                      "name": "linalg.yield",
+                                      "operands": [
+                                        16
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [],
+                                      "successors": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "results": [
+                            {
+                              "id": 11,
+                              "type": {
+                                "element": {
+                                  "kind": "integer",
+                                  "signed": false,
+                                  "text": "i64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  100,
+                                  8
+                                ],
+                                "text": "tensor<100x8xi64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 5,
+                          "name": "func.return",
+                          "operands": [
+                            11
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "results": [],
+              "successors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": [],
+  "successors": []
+}

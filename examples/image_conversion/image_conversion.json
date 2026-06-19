@@ -1,0 +1,1074 @@
+{
+  "attributes": [],
+  "dialect": "builtin",
+  "id": 0,
+  "name": "builtin.module",
+  "operands": [],
+  "properties": [],
+  "regions": [
+    {
+      "blocks": [
+        {
+          "arguments": [],
+          "id": 0,
+          "operations": [
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 1,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(tensor<3840x2160x3xi64>) -> tensor<3840x2160xi64>",
+                    "type": {
+                      "inputs": [
+                        {
+                          "element": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            3840,
+                            2160,
+                            3
+                          ],
+                          "text": "tensor<3840x2160x3xi64>"
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "element": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          },
+                          "kind": "ranked_tensor",
+                          "shape": [
+                            3840,
+                            2160
+                          ],
+                          "text": "tensor<3840x2160xi64>"
+                        }
+                      ],
+                      "text": "(tensor<3840x2160x3xi64>) -> tensor<3840x2160xi64>"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"image_conversion\"",
+                    "value": "image_conversion"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": [
+                    {
+                      "arguments": [
+                        {
+                          "id": 0,
+                          "type": {
+                            "element": {
+                              "kind": "integer",
+                              "signed": false,
+                              "text": "i64",
+                              "width": 64
+                            },
+                            "kind": "ranked_tensor",
+                            "shape": [
+                              3840,
+                              2160,
+                              3
+                            ],
+                            "text": "tensor<3840x2160x3xi64>"
+                          }
+                        }
+                      ],
+                      "id": 0,
+                      "operations": [
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 1,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "0 : index",
+                                "value": 0
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 1,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 2,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "1 : index",
+                                "value": 1
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 2,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 3,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "2 : index",
+                                "value": 2
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 3,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 4,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "3840 : index",
+                                "value": 3840
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 4,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 5,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "2160 : index",
+                                "value": 2160
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 5,
+                              "type": {
+                                "kind": "index",
+                                "text": "index"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "tensor",
+                          "id": 6,
+                          "name": "tensor.empty",
+                          "operands": [],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 6,
+                              "type": {
+                                "element": {
+                                  "kind": "integer",
+                                  "signed": false,
+                                  "text": "i64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  3840,
+                                  2160
+                                ],
+                                "text": "tensor<3840x2160xi64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "scf",
+                          "id": 7,
+                          "name": "scf.for",
+                          "operands": [
+                            1,
+                            4,
+                            2,
+                            6
+                          ],
+                          "properties": [],
+                          "regions": [
+                            {
+                              "blocks": [
+                                {
+                                  "arguments": [
+                                    {
+                                      "id": 8,
+                                      "type": {
+                                        "kind": "index",
+                                        "text": "index"
+                                      }
+                                    },
+                                    {
+                                      "id": 9,
+                                      "type": {
+                                        "element": {
+                                          "kind": "integer",
+                                          "signed": false,
+                                          "text": "i64",
+                                          "width": 64
+                                        },
+                                        "kind": "ranked_tensor",
+                                        "shape": [
+                                          3840,
+                                          2160
+                                        ],
+                                        "text": "tensor<3840x2160xi64>"
+                                      }
+                                    }
+                                  ],
+                                  "id": 0,
+                                  "operations": [
+                                    {
+                                      "attributes": [],
+                                      "dialect": "scf",
+                                      "id": 1,
+                                      "name": "scf.for",
+                                      "operands": [
+                                        1,
+                                        5,
+                                        2,
+                                        9
+                                      ],
+                                      "properties": [],
+                                      "regions": [
+                                        {
+                                          "blocks": [
+                                            {
+                                              "arguments": [
+                                                {
+                                                  "id": 11,
+                                                  "type": {
+                                                    "kind": "index",
+                                                    "text": "index"
+                                                  }
+                                                },
+                                                {
+                                                  "id": 12,
+                                                  "type": {
+                                                    "element": {
+                                                      "kind": "integer",
+                                                      "signed": false,
+                                                      "text": "i64",
+                                                      "width": 64
+                                                    },
+                                                    "kind": "ranked_tensor",
+                                                    "shape": [
+                                                      3840,
+                                                      2160
+                                                    ],
+                                                    "text": "tensor<3840x2160xi64>"
+                                                  }
+                                                }
+                                              ],
+                                              "id": 0,
+                                              "operations": [
+                                                {
+                                                  "attributes": [],
+                                                  "dialect": "tensor",
+                                                  "id": 1,
+                                                  "name": "tensor.extract",
+                                                  "operands": [
+                                                    0,
+                                                    8,
+                                                    11,
+                                                    1
+                                                  ],
+                                                  "properties": [],
+                                                  "regions": [],
+                                                  "results": [
+                                                    {
+                                                      "id": 13,
+                                                      "type": {
+                                                        "kind": "integer",
+                                                        "signed": false,
+                                                        "text": "i64",
+                                                        "width": 64
+                                                      }
+                                                    }
+                                                  ],
+                                                  "successors": []
+                                                },
+                                                {
+                                                  "attributes": [],
+                                                  "dialect": "tensor",
+                                                  "id": 2,
+                                                  "name": "tensor.extract",
+                                                  "operands": [
+                                                    0,
+                                                    8,
+                                                    11,
+                                                    2
+                                                  ],
+                                                  "properties": [],
+                                                  "regions": [],
+                                                  "results": [
+                                                    {
+                                                      "id": 14,
+                                                      "type": {
+                                                        "kind": "integer",
+                                                        "signed": false,
+                                                        "text": "i64",
+                                                        "width": 64
+                                                      }
+                                                    }
+                                                  ],
+                                                  "successors": []
+                                                },
+                                                {
+                                                  "attributes": [],
+                                                  "dialect": "tensor",
+                                                  "id": 3,
+                                                  "name": "tensor.extract",
+                                                  "operands": [
+                                                    0,
+                                                    8,
+                                                    11,
+                                                    3
+                                                  ],
+                                                  "properties": [],
+                                                  "regions": [],
+                                                  "results": [
+                                                    {
+                                                      "id": 15,
+                                                      "type": {
+                                                        "kind": "integer",
+                                                        "signed": false,
+                                                        "text": "i64",
+                                                        "width": 64
+                                                      }
+                                                    }
+                                                  ],
+                                                  "successors": []
+                                                },
+                                                {
+                                                  "attributes": [],
+                                                  "dialect": "func",
+                                                  "id": 4,
+                                                  "name": "func.call",
+                                                  "operands": [
+                                                    13,
+                                                    14,
+                                                    15
+                                                  ],
+                                                  "properties": [
+                                                    {
+                                                      "name": "callee",
+                                                      "value": {
+                                                        "kind": "symbol_ref",
+                                                        "nested": [],
+                                                        "root": "rgb_to_grayscale",
+                                                        "text": "@rgb_to_grayscale"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "regions": [],
+                                                  "results": [
+                                                    {
+                                                      "id": 16,
+                                                      "type": {
+                                                        "kind": "integer",
+                                                        "signed": false,
+                                                        "text": "i64",
+                                                        "width": 64
+                                                      }
+                                                    }
+                                                  ],
+                                                  "successors": []
+                                                },
+                                                {
+                                                  "attributes": [],
+                                                  "dialect": "tensor",
+                                                  "id": 5,
+                                                  "name": "tensor.insert",
+                                                  "operands": [
+                                                    16,
+                                                    12,
+                                                    8,
+                                                    11
+                                                  ],
+                                                  "properties": [],
+                                                  "regions": [],
+                                                  "results": [
+                                                    {
+                                                      "id": 17,
+                                                      "type": {
+                                                        "element": {
+                                                          "kind": "integer",
+                                                          "signed": false,
+                                                          "text": "i64",
+                                                          "width": 64
+                                                        },
+                                                        "kind": "ranked_tensor",
+                                                        "shape": [
+                                                          3840,
+                                                          2160
+                                                        ],
+                                                        "text": "tensor<3840x2160xi64>"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "successors": []
+                                                },
+                                                {
+                                                  "attributes": [],
+                                                  "dialect": "scf",
+                                                  "id": 6,
+                                                  "name": "scf.yield",
+                                                  "operands": [
+                                                    17
+                                                  ],
+                                                  "properties": [],
+                                                  "regions": [],
+                                                  "results": [],
+                                                  "successors": []
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "results": [
+                                        {
+                                          "id": 10,
+                                          "type": {
+                                            "element": {
+                                              "kind": "integer",
+                                              "signed": false,
+                                              "text": "i64",
+                                              "width": 64
+                                            },
+                                            "kind": "ranked_tensor",
+                                            "shape": [
+                                              3840,
+                                              2160
+                                            ],
+                                            "text": "tensor<3840x2160xi64>"
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "scf",
+                                      "id": 2,
+                                      "name": "scf.yield",
+                                      "operands": [
+                                        10
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [],
+                                      "successors": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "results": [
+                            {
+                              "id": 7,
+                              "type": {
+                                "element": {
+                                  "kind": "integer",
+                                  "signed": false,
+                                  "text": "i64",
+                                  "width": 64
+                                },
+                                "kind": "ranked_tensor",
+                                "shape": [
+                                  3840,
+                                  2160
+                                ],
+                                "text": "tensor<3840x2160xi64>"
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 8,
+                          "name": "func.return",
+                          "operands": [
+                            7
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "results": [],
+              "successors": []
+            },
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 2,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(i64, i64, i64) -> i64",
+                    "type": {
+                      "inputs": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        },
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        },
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i64",
+                          "width": 64
+                        }
+                      ],
+                      "text": "(i64, i64, i64) -> i64"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"rgb_to_grayscale\"",
+                    "value": "rgb_to_grayscale"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": [
+                    {
+                      "arguments": [
+                        {
+                          "id": 18,
+                          "type": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          }
+                        },
+                        {
+                          "id": 19,
+                          "type": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          }
+                        },
+                        {
+                          "id": 20,
+                          "type": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i64",
+                            "width": 64
+                          }
+                        }
+                      ],
+                      "id": 0,
+                      "operations": [
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 1,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "256 : i64",
+                                "value": 256
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 21,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 2,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "77 : i64",
+                                "value": 77
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 22,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 3,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "150 : i64",
+                                "value": 150
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 23,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 4,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "29 : i64",
+                                "value": 29
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 24,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 5,
+                          "name": "arith.muli",
+                          "operands": [
+                            18,
+                            22
+                          ],
+                          "properties": [
+                            {
+                              "name": "overflowFlags",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.overflow<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 25,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 6,
+                          "name": "arith.muli",
+                          "operands": [
+                            19,
+                            23
+                          ],
+                          "properties": [
+                            {
+                              "name": "overflowFlags",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.overflow<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 26,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 7,
+                          "name": "arith.muli",
+                          "operands": [
+                            20,
+                            24
+                          ],
+                          "properties": [
+                            {
+                              "name": "overflowFlags",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.overflow<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 27,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 8,
+                          "name": "arith.divsi",
+                          "operands": [
+                            25,
+                            21
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 28,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 9,
+                          "name": "arith.divsi",
+                          "operands": [
+                            26,
+                            21
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 29,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 10,
+                          "name": "arith.divsi",
+                          "operands": [
+                            27,
+                            21
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 30,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 11,
+                          "name": "arith.addi",
+                          "operands": [
+                            28,
+                            29
+                          ],
+                          "properties": [
+                            {
+                              "name": "overflowFlags",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.overflow<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 31,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 12,
+                          "name": "arith.addi",
+                          "operands": [
+                            31,
+                            30
+                          ],
+                          "properties": [
+                            {
+                              "name": "overflowFlags",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.overflow<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 32,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i64",
+                                "width": 64
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 13,
+                          "name": "func.return",
+                          "operands": [
+                            32
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "results": [],
+              "successors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": [],
+  "successors": []
+}

@@ -1,0 +1,329 @@
+{
+  "attributes": [],
+  "dialect": "builtin",
+  "id": 0,
+  "name": "builtin.module",
+  "operands": [],
+  "properties": [],
+  "regions": [
+    {
+      "blocks": [
+        {
+          "arguments": [],
+          "id": 0,
+          "operations": [
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 1,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(f32) -> f32",
+                    "type": {
+                      "inputs": [
+                        {
+                          "kind": "float",
+                          "text": "f32",
+                          "width": 32
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "kind": "float",
+                          "text": "f32",
+                          "width": 32
+                        }
+                      ],
+                      "text": "(f32) -> f32"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"conditional_sqrt\"",
+                    "value": "conditional_sqrt"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": [
+                    {
+                      "arguments": [
+                        {
+                          "id": 0,
+                          "type": {
+                            "kind": "float",
+                            "text": "f32",
+                            "width": 32
+                          }
+                        }
+                      ],
+                      "id": 0,
+                      "operations": [
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 1,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "hex": "0x0",
+                                "kind": "float",
+                                "text": "0.000000e+00 : f32",
+                                "value": 0
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 1,
+                              "type": {
+                                "kind": "float",
+                                "text": "f32",
+                                "width": 32
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 2,
+                          "name": "arith.cmpf",
+                          "operands": [
+                            0,
+                            1
+                          ],
+                          "properties": [
+                            {
+                              "name": "fastmath",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.fastmath<none>"
+                              }
+                            },
+                            {
+                              "name": "predicate",
+                              "value": {
+                                "kind": "integer",
+                                "text": "3 : i64",
+                                "value": 3
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 2,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i1",
+                                "width": 1
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "scf",
+                          "id": 3,
+                          "name": "scf.if",
+                          "operands": [
+                            2
+                          ],
+                          "properties": [],
+                          "regions": [
+                            {
+                              "blocks": [
+                                {
+                                  "arguments": [],
+                                  "id": 0,
+                                  "operations": [
+                                    {
+                                      "attributes": [],
+                                      "dialect": "math",
+                                      "id": 1,
+                                      "name": "math.sqrt",
+                                      "operands": [
+                                        0
+                                      ],
+                                      "properties": [
+                                        {
+                                          "name": "fastmath",
+                                          "value": {
+                                            "kind": "other",
+                                            "text": "#arith.fastmath<none>"
+                                          }
+                                        }
+                                      ],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 4,
+                                          "type": {
+                                            "kind": "float",
+                                            "text": "f32",
+                                            "width": 32
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "scf",
+                                      "id": 2,
+                                      "name": "scf.yield",
+                                      "operands": [
+                                        4
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [],
+                                      "successors": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "blocks": [
+                                {
+                                  "arguments": [],
+                                  "id": 0,
+                                  "operations": [
+                                    {
+                                      "attributes": [],
+                                      "dialect": "arith",
+                                      "id": 1,
+                                      "name": "arith.negf",
+                                      "operands": [
+                                        0
+                                      ],
+                                      "properties": [
+                                        {
+                                          "name": "fastmath",
+                                          "value": {
+                                            "kind": "other",
+                                            "text": "#arith.fastmath<none>"
+                                          }
+                                        }
+                                      ],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 5,
+                                          "type": {
+                                            "kind": "float",
+                                            "text": "f32",
+                                            "width": 32
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "math",
+                                      "id": 2,
+                                      "name": "math.sqrt",
+                                      "operands": [
+                                        5
+                                      ],
+                                      "properties": [
+                                        {
+                                          "name": "fastmath",
+                                          "value": {
+                                            "kind": "other",
+                                            "text": "#arith.fastmath<none>"
+                                          }
+                                        }
+                                      ],
+                                      "regions": [],
+                                      "results": [
+                                        {
+                                          "id": 6,
+                                          "type": {
+                                            "kind": "float",
+                                            "text": "f32",
+                                            "width": 32
+                                          }
+                                        }
+                                      ],
+                                      "successors": []
+                                    },
+                                    {
+                                      "attributes": [],
+                                      "dialect": "scf",
+                                      "id": 3,
+                                      "name": "scf.yield",
+                                      "operands": [
+                                        6
+                                      ],
+                                      "properties": [],
+                                      "regions": [],
+                                      "results": [],
+                                      "successors": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "results": [
+                            {
+                              "id": 3,
+                              "type": {
+                                "kind": "float",
+                                "text": "f32",
+                                "width": 32
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 4,
+                          "name": "func.return",
+                          "operands": [
+                            3
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "results": [],
+              "successors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": [],
+  "successors": []
+}

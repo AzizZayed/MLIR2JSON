@@ -1,0 +1,189 @@
+{
+  "attributes": [],
+  "dialect": "builtin",
+  "id": 0,
+  "name": "builtin.module",
+  "operands": [],
+  "properties": [],
+  "regions": [
+    {
+      "blocks": [
+        {
+          "arguments": [],
+          "id": 0,
+          "operations": [
+            {
+              "attributes": [],
+              "dialect": "func",
+              "id": 1,
+              "name": "func.func",
+              "operands": [],
+              "properties": [
+                {
+                  "name": "function_type",
+                  "value": {
+                    "kind": "type",
+                    "text": "(i32) -> i32",
+                    "type": {
+                      "inputs": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i32",
+                          "width": 32
+                        }
+                      ],
+                      "kind": "function",
+                      "results": [
+                        {
+                          "kind": "integer",
+                          "signed": false,
+                          "text": "i32",
+                          "width": 32
+                        }
+                      ],
+                      "text": "(i32) -> i32"
+                    }
+                  }
+                },
+                {
+                  "name": "sym_name",
+                  "value": {
+                    "kind": "string",
+                    "text": "\"classic\"",
+                    "value": "classic"
+                  }
+                }
+              ],
+              "regions": [
+                {
+                  "blocks": [
+                    {
+                      "arguments": [
+                        {
+                          "id": 0,
+                          "type": {
+                            "kind": "integer",
+                            "signed": false,
+                            "text": "i32",
+                            "width": 32
+                          }
+                        }
+                      ],
+                      "id": 0,
+                      "operations": [
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 1,
+                          "name": "arith.constant",
+                          "operands": [],
+                          "properties": [
+                            {
+                              "name": "value",
+                              "value": {
+                                "kind": "integer",
+                                "text": "2 : i32",
+                                "value": 2
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 1,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i32",
+                                "width": 32
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 2,
+                          "name": "arith.muli",
+                          "operands": [
+                            0,
+                            1
+                          ],
+                          "properties": [
+                            {
+                              "name": "overflowFlags",
+                              "value": {
+                                "kind": "other",
+                                "text": "#arith.overflow<none>"
+                              }
+                            }
+                          ],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 2,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i32",
+                                "width": 32
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "arith",
+                          "id": 3,
+                          "name": "arith.divsi",
+                          "operands": [
+                            2,
+                            1
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [
+                            {
+                              "id": 3,
+                              "type": {
+                                "kind": "integer",
+                                "signed": false,
+                                "text": "i32",
+                                "width": 32
+                              }
+                            }
+                          ],
+                          "successors": []
+                        },
+                        {
+                          "attributes": [],
+                          "dialect": "func",
+                          "id": 4,
+                          "name": "func.return",
+                          "operands": [
+                            3
+                          ],
+                          "properties": [],
+                          "regions": [],
+                          "results": [],
+                          "successors": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "results": [],
+              "successors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "results": [],
+  "successors": []
+}
